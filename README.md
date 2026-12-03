@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hotel Booking & Cancellation Dashboard
 
 A standalone React + Vite recreation of the supplied Power BI report. It does not use Power BI Service or embed a PBIX file.
@@ -17,3 +18,6 @@ The included `public/bookings.json` is derived from the uploaded Excel workbook.
 
 ## Data model
 Columns used: hotel, is_canceled, arrival_date_year, adults, children, babies, customer_type, deposit_type, required_car_parking_spaces, total_of_special_requests, country, adr.
+=======
+# Hotel-booking-and-cancellation-dashboard
+>>>>>>> 73e465796565631c731290c47aaeda10738d205d
